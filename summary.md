@@ -1,0 +1,1 @@
+Today, we focused on outlining strategies for selling SAP Business AI to new customers with complex SAP landscapes, providing a 10-bullet point summary from an expert sales perspective.
